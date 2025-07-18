@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 const Footer = () => {
   return (
     <footer className="bg-neutral-dark text-white mt-12">
@@ -10,10 +12,10 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold text-white">Hızlı Linkler</h3>
             <ul className="mt-2 space-y-1">
-              <li><a href="/hakkimizda" className="text-gray-300 hover:text-white">Hakkımızda</a></li>
-              <li><a href="/hizmetlerimiz" className="text-gray-300 hover:text-white">Hizmetlerimiz</a></li>
-              <li><a href="/galeri/stand" className="text-gray-300 hover:text-white">Galeri</a></li>
-              <li><a href="/iletisim" className="text-gray-300 hover:text-white">İletişim</a></li>
+              <li><Link to="/hakkimizda" className="text-gray-300 hover:text-white">Hakkımızda</Link></li>
+              <li><Link to="/hizmetlerimiz" className="text-gray-300 hover:text-white">Hizmetlerimiz</Link></li>
+              <li><Link to="/galeri/stand" className="text-gray-300 hover:text-white">Galeri</Link></li>
+              <li><Link to="/iletisim" className="text-gray-300 hover:text-white">İletişim</Link></li>
             </ul>
           </div>
           <div>
