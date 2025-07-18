@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { config } from '../../public/images/stand/config';
+import { config } from '../config';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);

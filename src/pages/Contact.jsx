@@ -50,22 +50,23 @@ const Contact = () => {
             <div>
               <h2 className="text-2xl font-bold mb-4">İletişim Bilgilerimiz</h2>
               <div className="space-y-3 text-lg">
-                <p><strong>Adres:</strong> Gülbahar Mah. Gülbağ Cad. No:41 ŞİŞLİ / İSTANBUL</p>
+                <p><strong>Adres:</strong> Plus Adv, 41/B, Gülbahar Mah. Gülbağ Cad. No:41 34381 ŞİŞLİ / İSTANBUL</p>
                 <p><strong>Telefon:</strong> 0 212 266 66 33</p>
+                <p><strong>WhatsApp:</strong> +90 553 925 18 02</p>
                 <p><strong>E-posta:</strong> info@plus-reklam.com</p>
-                <p><strong>Çalışma Saatleri:</strong> H.içi 09:00 - 18:00</p>
               </div>
             </div>
             <div>
                 <h2 className="text-2xl font-bold mb-4">Konumumuz</h2>
                 <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden shadow-lg">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3008.336110365134!2d28.99656567601932!3d41.06173991410819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab65d55555555%3A0x28ab8b3164999144!2zR8O8bGJhaGFyLCAzNDM5NA!5e0!3m2!1str!2str!4v1677872651009!5m2!1str!2str"
-                        width="100%"
-                        height="100%"
-                        style={{border:0}}
-                        allowFullScreen=""
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3007.7493260064725!2d28.99197071283531!3d41.07447177122177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab6f7475bac87%3A0x5bc26a5d76ef870a!2sPlus%20Adv!5e0!3m2!1str!2str!4v1752876560522!5m2!1str!2str" 
+                        width="100%" 
+                        height="100%" 
+                        style={{border:0}} 
+                        allowFullScreen="" 
                         loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
                         title="Google Harita Konumu"
                     ></iframe>
                 </div>

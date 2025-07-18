@@ -7,10 +7,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'brand-blue': '#0D47A1',
-        'brand-yellow': '#FFC107',
-        'neutral-light': '#F5F5F5',
-        'neutral-dark': '#212121',
+        'brand-primary': '#E91E63',
+        'brand-primary-dark': '#D91A60',
+        'brand-secondary': '#4A4A4A',
+        'brand-accent': '#CCCCCC',
+        'neutral-light': '#f8f9fa',
+        'neutral-dark': '#333333',
       }
     },
   },

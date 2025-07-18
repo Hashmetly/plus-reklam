@@ -1,8 +1,8 @@
 import { motion } from 'framer-motion';
 
 const WhatsAppFAB = () => {
-  const phoneNumber = "905551234567"; // Örnek telefon numarası, ülke koduyla
-  const message = "Merhaba, web sitenizden ulaşıyorum.";
+  const phoneNumber = "905539251802"; //  telefon numarası, ülke koduyla
+  const message = "";
 
   return (
     <motion.a

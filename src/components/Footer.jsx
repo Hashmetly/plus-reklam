@@ -18,8 +18,9 @@ const Footer = () => {
           </div>
           <div>
             <h3 className="text-xl font-bold text-white">İletişim</h3>
-            <p className="mt-2 text-gray-300">Gülbahar Mah. Gülbağ Cad. No:41 ŞİŞLİ / İSTANBUL</p>
+            <p className="mt-2 text-gray-300">Plus Adv, 41/B, Gülbahar Mah. Gülbağ Cad. No:41 34381 ŞİŞLİ / İSTANBUL</p>
             <p className="text-gray-300">Telefon: 0 212 266 66 33</p>
+            <p className="text-gray-300">WhatsApp: +90 553 925 18 02</p>
             <p className="text-gray-300">Email: info@plus-reklam.com</p>
           </div>
         </div>
